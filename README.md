@@ -38,17 +38,6 @@ Esto instala las librerías necesarias: `PySide6` (interfaz gráfica), `pyqtgrap
 
 El simulador implementa el lazo cerrado con realimentación negativa de la **Sección 3.1** del trabajo práctico:
 
-```text
-               θi [V]          e [V]           q ∈ {0, 1}        P [W]
- Nivel (1..5) ──▶(+)────────▶ [ Controlador ] ──────────▶ [ Actuador ] ──▶(+)──▶ P_neta [W]
-                  ▲ −          ON/OFF ±5 °C               Relé 2200 W      ▲ −
-                  │            (Ciclo SCAN)                                │ Per [W]
-                  │                                                        │
-                  │            f(t) [V]                    θo(t) [°C]      │
-                  └─────────── [ Transductor H(s) ] ◀──── [ Planta Térmica G(s) ]
-                               Termopar K + AD8495         Vidrio + Sartén + Aceite
-```
-
 ### 2.1. Planta Térmica de Primer Orden (Sección 3.1)
 
 La sartén con aceite sobre la placa vitrocerámica se modela como un sistema térmico de primer orden con disipación natural hacia el ambiente (`θa = 25 °C`):
