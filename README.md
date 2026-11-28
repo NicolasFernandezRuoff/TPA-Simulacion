@@ -4,7 +4,7 @@
 - **Universidad:** Universidad Tecnológica Nacional – Facultad Regional Buenos Aires (UTN FRBA)
 - **Comisión:** K4521 – Turno Mañana
 - **Profesor:** Ing. Omar Civale
-- **Documento de referencia:** `TP_TPA_Vitroceramica_v2.docx (2).pdf`
+- **Documento de referencia:** `K4521 - Fernandez, Cahue, - TFI 2026 - II.pdf`
 
 ---
 
