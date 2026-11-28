@@ -26,11 +26,7 @@ Esto instala las librerías necesarias: `PySide6` (interfaz gráfica), `pyqtgrap
 | Modo | Comando | Qué hace |
 | :--- | :--- | :--- |
 | **Interfaz Gráfica (Recomendado)** | `python main.py` | Abre la simulación interactiva en tiempo real con panel de vitrocerámica, controles, gráficos sincronizados y verificación en vivo. |
-| **Modo Headless (Informe)** | `python main.py --headless` | Ejecuta automáticamente los 1800 s de la Sección 3.9, verifica los 6 criterios (`PASS/FAIL`) y exporta `figura_4_reproducida.png` y `simulacion_autochef.csv`. |
 | **Pruebas Automáticas** | `python -m pytest autochef_sim/tests -v` | Corre los 24 tests que validan ecuaciones físicas, perturbaciones, fallas y GUI. |
-
-> **Nota para Linux sin entorno gráfico (servidores / SSH):**  
-> Ejecutá `export QT_QPA_PLATFORM=offscreen && python main.py --headless`.
 
 ---
 
